@@ -1,0 +1,54 @@
+﻿
+@{
+    ViewData["Title"] = "Login";
+}
+@using JobPortal.ViewModels
+@model LoginViewModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="~/Layout/assets/style.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Login to your Account</h2>
+
+        <form asp-action="LoginConfirm"asp-controller="Account" novalidate>
+            
+
+
+            <div class="form-group">
+                <input type="text" asp-for="@Model.UserName" placeholder="Username or Email">
+                <small class="error" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+                <input type="password" asp-for="@Model.Password" placeholder="Password">
+                <small class="error" id="passwordError"></small>
+            </div>
+
+            <div class="forget">
+                <a asp-action="ForgetPassword" asp-controller="Account">Forget your password?</a>
+            </div>
+
+            <button class="sign-in-btn">Log in</button>
+        </form>
+
+        <div class="footer-link">
+            New to CareerConnect?
+            <a  asp-action="Register" asp-controller="Account">Join now</a>
+        </div>
+    </div>
+
+    <script src="~/Layout/assets/script.js"></script>
+    <script src="~/Layout/assets/navbar.js"></script>
+</body>
+</html>
+
+                
+      

@@ -1,0 +1,175 @@
+﻿@using JobPortal.ViewModels
+@model List<UsersVM>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - CareerConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="~/Layout/assets/style.css" asp-append-version="true">
+
+    <style>
+        .btn-action {
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-block {
+            background: #e74c3c;
+            color: #fff;
+        }
+        .btn-block:hover {
+            background: #c0392b;
+        }
+
+        .btn-unblock {
+            background: #2ecc71;
+            color: #fff;
+        }
+        .btn-unblock:hover {
+            background: #27ae60;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            color: white;
+        }
+        .badge-admin { background: #3498db; }
+        .badge-employer { background: #f39c12; }
+        .badge-seeker { background: #9b59b6; }
+
+        .admin-controls {
+            margin: 15px 0;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        .admin-controls input, 
+        .admin-controls select, 
+        .admin-controls button {
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        .btn-search {
+            background: #2980b9;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-search:hover {
+            background: #21618c;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div><strong>CareerConnect Admin</strong></div>
+    <div class="right-side">
+        <nav>
+            <a asp-controller="Home" asp-action="Index">Back to Site</a>
+        </nav>
+        <div class="avatar" style="width: 32px; height: 32px; background: #ccc; border-radius: 50%;"></div>
+    </div>
+</header>
+
+<div class="container">
+    <h1 class="title">Admin Dashboard</h1>
+
+    <div class="section-title">User Management</div>
+
+    <!-- 🔍 Search & Filter -->
+        <form method="get" asp-action="Dashboard" class="filter-form" style="margin-bottom:20px; display:flex; gap:10px; align-items:center;">
+            <!-- search -->
+            <input type="text" name="search" value="@Context.Request.Query["search"]"
+                   placeholder="Search users..."
+                   style="padding:8px; width:200px;" />
+
+            <!-- role filter -->
+            <select name="roleFilter" style="padding:8px;">
+                <option value="all" selected="@("all" == Context.Request.Query["roleFilter"])">All Roles</option>
+                <option value="admins" selected="@("admins" == Context.Request.Query["roleFilter"])">Admin</option>
+                <option value="Employer" selected="@("Employer" == Context.Request.Query["roleFilter"])">Employer</option>
+                <option value="Seeker" selected="@("Seeker" == Context.Request.Query["roleFilter"])">Seeker</option>
+            </select>
+
+            <button type="submit" style="padding:8px 16px; background:#007bff; color:#fff; border:none; border-radius:4px;">
+                Apply
+            </button>
+        </form>
+   
+   
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <table id="usersTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>FirstName</th>
+                        <th>LastName</th>
+                        <th>Email</th>
+                        <th>Roles</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var user in Model)
+                    {
+                        <tr>
+                            <td>@user.id</td>
+                            <td>@user.Firstname</td>
+                            <td>@user.Lastname</td>
+                            <td>@user.email</td>
+                            <td>
+                                @foreach (var role in user.Roles)
+                                {
+                                    if (role == "Admin")
+                                    {
+                                        <span class="badge badge-admin">@role</span>
+                                    }
+                                    else if (role == "Employer")
+                                    {
+                                        <span class="badge badge-employer">@role</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge badge-seeker">@role</span>
+                                    }
+                                }
+                            </td>
+                            <td class="actions">
+                                @if (user.IsLocked)
+                                {
+                                    <a asp-action="UnblockUser" asp-route-id="@user.id" class="btn-action btn-unblock">
+                                        <i class="fa fa-unlock"></i> Unblock
+                                    </a>
+                                }
+                                else
+                                {
+                                    <a asp-action="BlockUser" asp-route-id="@user.id" class="btn-action btn-block">
+                                        <i class="fa fa-ban"></i> Block
+                                    </a>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

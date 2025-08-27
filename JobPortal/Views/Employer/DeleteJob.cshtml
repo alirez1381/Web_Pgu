@@ -1,0 +1,86 @@
+﻿@model Job;
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creat job</title>
+
+    <link rel="stylesheet" href="~/Layout/assets/style.css" asp-append-version="true" />
+
+</head>
+<body>
+
+
+
+    <form asp-controller="Employer" asp-action="DeleteJob" asp-route-id="@Model.Id" method="post" enctype="multipart/form-data">
+
+        <div class="container">
+            <h1 class="title">Post a job</h1>
+
+            <label>Job title</label>
+            <input type="text" asp-for=Title placeholder="e.g. Software Engineer" disabled>
+
+            <label>Full description</label>
+            <textarea asp-for=Description placeholder="type job description here..." disabled></textarea>
+
+            <div class="form-group">
+                <label asp-for="JobType">Job type</label>
+                <select asp-for="JobType" asp-items="Html.GetEnumSelectList<Job.JobTypeEnum>()" class="form-control" disabled>
+                    <option value="">Select</option>
+                </select>
+                <span asp-validation-for="JobType" class="text-danger"></span>
+            </div>
+
+
+            <label>Location</label>
+            <input asp-for="Location" type="text" placeholder="e.g. Remote, New York NY" disabled>
+
+            <label>Salary range</label>
+            <div class="inline-inputs">
+                <input asp-for=MinSalary type="text" placeholder="Minimum">
+                <input asp-for=MaxSalary type="text" placeholder="Maximum">
+            </div>
+
+            <label>Requred skills</label>
+            <input asp-for=Skills type="text" placeholder="e.g. Java, python, SQL" disabled>
+
+            <div class="form-group">
+                <label asp-for="JobType">Job type</label>
+                <select asp-for="experiencelevel" asp-items="Html.GetEnumSelectList<Job.ExperienceLevel>()" class="form-control" disabled>
+                    <option value="">Select</option>
+                </select>
+                <span asp-validation-for="JobType" class="text-danger"></span>
+            </div>
+
+            <label>Company name</label>
+            <input type="text" asp-for=CompanyName placeholder="company name" disabled>
+
+            <label>Website (optional)</label>
+            <input asp-for=Website type="url" placeholder="company website" disabled>
+
+            <label>Contact email</label>
+            <input asp-for=Email type="email" placeholder="company email" disabled>
+
+            <div class="form-group">
+                <label asp-for="jobImage">Upload Company Logo (optional)</label>
+                <input asp-for="jobImage" type="file" class="form-control" disabled />
+                <span asp-validation-for="jobImage" class="text-danger"></span>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <button type="submit" class="btn btn-danger form-control">Delete Job</button>
+            </div>
+
+        </div>
+
+
+    </form>
+
+
+    @* <script src="~/Layout/assets/script.js"></script>
+    <script src="~/Layout/assets/footer.js"></script> *@
+</body>
+</html>

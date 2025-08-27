@@ -1,0 +1,95 @@
+﻿@model List<Job>;
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employer Dashboard</title>
+
+    <link rel="stylesheet" href="~/Layout/assets/style.css" asp-append-version="true" />
+
+</head>
+
+<body>
+
+   
+
+    <div class="container">
+        <h1 class="title">Welcome back </h1>
+
+        <div class="stats">
+            <div class="card">
+                <div>Active Job Posts</div>
+                <h2>0</h2>
+            </div>
+            <div class="card">
+                <div>Expired Job Posts</div>
+                <h2>0</h2>
+            </div>
+            <div class="card">
+                <div>Pending Job Posts</div>
+                <h2>0</h2>
+            </div>
+            <div class="card">
+                <div>Total Applications</div>
+                <h2>0</h2>
+            </div>
+        </div>
+
+        <div class="section-title">Your Job Posts</div>
+        <!-- <div class="empty-state">
+            <p>No job posts created yet</p>
+            <p>Click "Creat New Job Post" blow to get started</p>
+        </div> -->
+
+        <div class="card-body">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Company Name</th>
+                        <th>Job Title</th>
+                        <th>Offer Status</th>
+                        <th>Submission Date</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                    @foreach(var job in Model){
+                <tbody>
+                    <tr>
+                        <td>@job.CompanyName</td>
+                        <td>@job.Title</td>
+                        <td>@job.CompanyStutus</td>
+                        <td>@job.Created</td>
+                            <td>@job.Status</td>
+                        
+                        <td class="actions">
+                          <a asp-action="EditJob" asp-route-id="@job.Id">Edit</a>
+                         |<a asp-action="DeleteJob" asp-route-id="@job.Id">Delete</a>
+                         |<a href="#">Renew</a></td>
+                    </tr>
+                   
+                </tbody>
+                }
+            </table>
+        </div>
+
+
+       
+
+        <div class="col-6 text-end">
+            <a asp-controller="Employer" asp-action="CreateJob" class="btn btn-primary">
+                <i class="bi bi-plus-circle"></i> Creat New Job
+            </a>
+
+        </div>
+    </div>
+
+ @*    <script src="~/Layout/assets/script.js"></script>
+    <script src="~/Layout/assets/footer.js"></script> *@
+</body>
+</html>

@@ -1,0 +1,163 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+@model List<Job>;
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+
+    .avatar {
+        width: 10px; /* عرض */
+        height: 10px; /* ارتفاع */
+        object-fit: cover; /* عکس رو از وسط کراپ می‌کنه و مربع می‌کنه */
+        border-radius: 8px; /* اختیاری: گوشه‌های گرد */
+    }
+
+    .favorite-btn {
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 6px;
+        line-height: 1;
+        border-radius: 8px;
+        transition: transform .15s ease;
+    }
+
+        .favorite-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .favorite-btn .fa-heart {
+            font-size: 22px;
+            color: #555;
+        }
+
+        .favorite-btn.active .fa-heart {
+            color: #e74c3c; /* قرمز وقتی فیوریت شد */
+        }
+
+    </style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerConnect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/Layout/assets/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <section class="hero">
+            <div class="image-wrapper">
+                <img src="~/Layout/assets/image/image.png" alt="">
+                <div class="text-overlay">
+                    <p>Find Your Dream</p>
+                    <div class="buttons">
+                        <button class="employer" id="employerBtn">Employers</button>
+                        <button class="seeker" id="seekerBtn">Seekers</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <input type="text" placeholder="Search jobs...">
+        </section>
+
+        <section class="job-listings">
+            <h3>New Job Listings</h3>
+            @foreach(var job in Model){
+            <div class="job-card">
+                <div class="job-info">
+                    
+                    <table class="job-table">
+                        
+                        <tr>
+                            <th>Company Name</th>
+                            <td>@job.CompanyName</td>
+                        </tr>
+                        <tr>
+                            <th>Job Title</th>
+                            <td>@job.Title</td>
+                        </tr>
+                        <tr>
+                            <th>Offer Status</th>
+                            <td>@job.CompanyStutus</td>
+                        </tr>
+                        <tr>
+                            <th>Submission Date</th>
+                            <td>@job.Created.ToString("yyyy-MM-dd")</td>
+                        </tr>
+                        
+                    </table>
+
+                    <!-- دکمه‌ها -->
+                    <div class="job-actions">
+                        <!-- رفتن به صفحه جزئیات -->
+                        <a asp-controller="Job" asp-action="Details" asp-route-id="@job.Id"
+                           class="apply-btn">Job Detail</a>
+
+                        <!-- افزودن به فیوریت با کلیک روی قلب -->
+                            <!-- دکمه قلب داخل کارت -->
+                            <button class="favorite-btn" onclick="toggleFavorite(@job.Id, this)" title="Add to favorites">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                    </div>
+                </div>
+
+                <!-- لوگوی شرکت -->
+                    <img src="@("data:image/jpeg;base64,"+ Convert.ToBase64String(job.jobImage))" class="avator">
+            </div>
+            }
+        </section>
+
+
+        <section class="cta">
+            <h2>Ready to find your next opportunity?</h2>
+            <button id="ctaRegister">Register Now</button>
+        </section>
+    </div>
+
+    <script>
+        async function toggleFavorite(jobId, btnEl) {
+            const isActive = btnEl.classList.contains("active");
+            let url = isActive ? `/Seeker/RemoveFavorite?jobId=${jobId}`
+                : `/Seeker/AddFavorite?jobId=${jobId}`;
+            let method = "POST";
+
+            try {
+                const res = await fetch(url, { method });
+                if (res.ok) {
+                    const icon = btnEl.querySelector("i");
+                    if (isActive) {
+                        // حذف از فیوریت
+                        btnEl.classList.remove("active");
+                        icon.classList.remove("fa-solid");
+                        icon.classList.add("fa-regular");
+                    } else {
+                        // افزودن به فیوریت
+                        btnEl.classList.add("active");
+                        icon.classList.remove("fa-regular");
+                        icon.classList.add("fa-solid");
+                    }
+                } else {
+                    alert("Error processing request!");
+                }
+            } catch (err) {
+                alert("Network error!");
+            }
+        }
+    </script>
+
+
+
+
+    <script src="~/Layout/assets/script.js"></script>
+    <script src="~/Layout/assets/navbar.js"></script>
+    <script src="~/Layout/assets/footer.js"></script>
+</body>
+</html>

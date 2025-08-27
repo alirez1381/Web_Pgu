@@ -1,0 +1,195 @@
+﻿@using JobPortal.Models;
+@model List<Job>;
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - CareerConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+
+    <style>
+        .btn-action {
+            padding: 10px 12px;
+            border-radius: 8px;
+            font-size: 12px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+
+        /* دکمه قرمز */
+        .btn-block {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: #fff;
+        }
+
+            .btn-block:hover {
+                background: linear-gradient(135deg, #ff5f4c, #e74c3c);
+                transform: translateY(-2px);
+            }
+
+        /* دکمه سبز */
+        .btn-unblock {
+            background: linear-gradient(135deg, #2ecc71, #27ae60);
+            color: #fff;
+        }
+
+            .btn-unblock:hover {
+                background: linear-gradient(135deg, #48e68b, #2ecc71);
+                transform: translateY(-2px);
+            }
+
+        /* دکمه آبی (مثلا برای Pending یا Search) */
+        .btn-blue {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: #fff;
+        }
+
+            .btn-blue:hover {
+                background: linear-gradient(135deg, #4aa3f0, #3498db);
+                transform: translateY(-2px);
+            }
+
+        /* بج‌ها (badge) */
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 14px;
+            font-size: 12px;
+            color: white;
+            font-weight: 500;
+        }
+
+        .badge-admin {
+            background: #3498db;
+        }
+
+        .badge-employer {
+            background: #f39c12;
+        }
+
+        .badge-seeker {
+            background: #9b59b6;
+        }
+
+        /* کنترل‌های سرچ */
+        .admin-controls {
+            margin: 15px 0;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+            .admin-controls input,
+            .admin-controls select,
+            .admin-controls button {
+                padding: 8px 12px;
+                border-radius: 6px;
+                border: 1px solid #ccc;
+            }
+
+        .btn-search {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+            .btn-search:hover {
+                background: linear-gradient(135deg, #4aa3f0, #3498db);
+                transform: translateY(-2px);
+            }
+
+        .inline-form {
+            display: inline-block;
+            margin-right: 5px; 
+        }
+
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Admin Dashboard</h1>
+
+        <div class="section-title">Job Management</div>
+
+        <!-- Search bar -->
+        <form asp-controller="Admin" asp-action="JobList" method="get" class="search-bar">
+            <input type="text" name="search" value="@Context.Request.Query["search"]" placeholder="Search job title..." />
+
+            <select name="status">
+                <option value="all" selected="@(Context.Request.Query["status"] == "all")">All Statuses</option>
+                <option value="Pending" selected="@(Context.Request.Query["status"] == "Pending")">Pending</option>
+                <option value="Approved" selected="@(Context.Request.Query["status"] == "Approved")">Approved</option>
+                <option value="Cancelled" selected="@(Context.Request.Query["status"] == "Cancelled")">Cancelled</option>
+            </select>
+
+            <button type="submit" class="btn-search">
+                <i class="fa fa-search"></i> Search
+            </button>
+        </form>
+
+
+        <!-- Job table -->
+        <div class="card">
+            <div class="card-body">
+                <table id="jobsTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Job Title</th>
+                            <th>Company Name</th>
+                            <th>Employer First Name</th>
+                            <th>Employer Last Name</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach(var job in Model){
+                        <tr>
+                            <td>@job.Id</td>
+                            <td>@job.Title</td>
+                            <td>@job.CompanyName</td>
+                            <td>@job.Employer.Firstname</td>
+                            <td>@job.Employer.Lastname</td>
+                            <td><span class="btn-pending">@job.Status</span></td>
+                                <td>
+                                    <form asp-action="ChangeJobStatus" method="post" class="inline-form">
+                                        <input type="hidden" name="id" value="@job.Id" />
+                                        <input type="hidden" name="status" value="@SD.StatusPending" />
+                                        <button type="submit" class="btn-action btn-blue">Pending</button>
+                                    </form>
+
+                                    <form asp-action="ChangeJobStatus" method="post" class="inline-form">
+                                        <input type="hidden" name="id" value="@job.Id" />
+                                        <input type="hidden" name="status" value="@SD.StatusApproved" />
+                                        <button type="submit" class="btn-action btn-unblock">Accept</button>
+                                    </form>
+
+                                    <form asp-action="ChangeJobStatus" method="post" class="inline-form">
+                                        <input type="hidden" name="id" value="@job.Id" />
+                                        <input type="hidden" name="status" value="@SD.StatusCancelled" />
+                                        <button type="submit" class="btn-action btn-block">Cancel</button>
+                                    </form>
+                                </td>
+                        </tr>
+                        }
+                       
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="./footer.js"></script>
+</body>
+</html>

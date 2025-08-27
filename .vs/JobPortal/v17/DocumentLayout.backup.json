@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\JobPortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\viewmodels\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\areas\\identity\\data\\jobportalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\areas\\identity\\data\\jobportalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\models\\restpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\models\\restpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\models\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\models\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\controllers\\employercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\views\\account\\forgetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\account\\forgetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\views\\account\\resendemailforgetpass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\account\\resendemailforgetpass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\views\\account\\forgetpasswordlv3.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\views\\account\\forgetpasswordlv3.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\viewmodels\\restpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\viewmodels\\restpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\helpers\\roleredirecthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\helpers\\roleredirecthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|c:\\users\\asus\\source\\repos\\jobportal\\jobportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC83A3E7-5290-40EF-BAF9-41384AA2CAA6}|JobPortal\\JobPortal.csproj|solutionrelative:jobportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Controllers\\HomeController.cs*",
+              "RelativeToolTip": "JobPortal\\Controllers\\HomeController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T03:25:11.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JobApplication.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Models\\JobApplication.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Models\\JobApplication.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Models\\JobApplication.cs",
+              "RelativeToolTip": "JobPortal\\Models\\JobApplication.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T03:23:36.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RestPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Models\\RestPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Models\\RestPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Models\\RestPasswordViewModel.cs",
+              "RelativeToolTip": "JobPortal\\Models\\RestPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T03:23:35.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JobPortalContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Areas\\Identity\\Data\\JobPortalContext.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Areas\\Identity\\Data\\JobPortalContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Areas\\Identity\\Data\\JobPortalContext.cs",
+              "RelativeToolTip": "JobPortal\\Areas\\Identity\\Data\\JobPortalContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T07:18:44.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Job.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Models\\Job.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Models\\Job.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Models\\Job.cs",
+              "RelativeToolTip": "JobPortal\\Models\\Job.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T07:19:37.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployerController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Controllers\\EmployerController.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Controllers\\EmployerController.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Controllers\\EmployerController.cs",
+              "RelativeToolTip": "JobPortal\\Controllers\\EmployerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T07:18:33.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T08:54:50.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RestPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\ViewModels\\RestPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "JobPortal\\ViewModels\\RestPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\ViewModels\\RestPasswordViewModel.cs",
+              "RelativeToolTip": "JobPortal\\ViewModels\\RestPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T08:00:41.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "JobPortal\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwCYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T03:44:51.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\ViewModels\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "JobPortal\\ViewModels\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\ViewModels\\ErrorViewModel.cs",
+              "RelativeToolTip": "JobPortal\\ViewModels\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T07:28:05.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResendEmailForgetPass.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Views\\Account\\ResendEmailForgetPass.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Account\\ResendEmailForgetPass.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Views\\Account\\ResendEmailForgetPass.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Account\\ResendEmailForgetPass.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T15:14:18.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "JobPortal\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T03:23:36.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ForgetPasswordLv3.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Views\\Account\\ForgetPasswordLv3.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Account\\ForgetPasswordLv3.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Views\\Account\\ForgetPasswordLv3.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Account\\ForgetPasswordLv3.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T07:56:55.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ForgetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Views\\Account\\ForgetPassword.cshtml",
+              "RelativeDocumentMoniker": "JobPortal\\Views\\Account\\ForgetPassword.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Views\\Account\\ForgetPassword.cshtml",
+              "RelativeToolTip": "JobPortal\\Views\\Account\\ForgetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T11:22:41.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoleRedirectHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Helpers\\RoleRedirectHelper.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Helpers\\RoleRedirectHelper.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Helpers\\RoleRedirectHelper.cs",
+              "RelativeToolTip": "JobPortal\\Helpers\\RoleRedirectHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T11:15:10.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Program.cs",
+              "RelativeDocumentMoniker": "JobPortal\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\JobPortal\\JobPortal\\Program.cs",
+              "RelativeToolTip": "JobPortal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:01:29.294Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

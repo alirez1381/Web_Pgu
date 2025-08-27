@@ -1,0 +1,96 @@
+﻿@using JobPortal.ViewModels;
+@model EditJobVM;
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creat job</title>
+
+    <link rel="stylesheet" href="~/Layout/assets/style.css" asp-append-version="true" />
+
+</head>
+<body>
+
+
+
+    <form asp-controller="Employer" asp-action="EditJob" method="post" asp-route-id="@Model.Id" enctype="multipart/form-data">
+
+        <div class="container">
+            <h1 class="title">Post a job</h1>
+
+            <label>Job title</label>
+            <input type="text" asp-for=Title placeholder="e.g. Software Engineer">
+            <span asp-validation-for="Title" style="color:red" class="text-danger"></span>
+
+            <label>Full description</label>
+            <textarea asp-for=Description placeholder="type job description here..."></textarea>
+
+            <div class="form-group">
+                <label asp-for="JobType">Job type</label>
+                <select asp-for="JobType" asp-items="Html.GetEnumSelectList<Job.JobTypeEnum>()" class="form-control">
+                    <option value="">Select</option>
+                </select>
+                <span asp-validation-for="JobType" style="color:red" class="text-danger"></span>
+            </div>
+
+
+            <label>Location</label>
+            <input asp-for="Location" type="text" placeholder="e.g. Remote, New York NY">
+            <span asp-validation-for="Location" style="color:red" class="text-danger"></span>
+
+            <label>Salary range</label>
+            <div class="inline-inputs">
+                <input asp-for=MinSalary type="text" placeholder="Minimum">
+                <span asp-validation-for="MaxSalary" style="color:red" class="text-danger"></span>
+                <input asp-for=MaxSalary type="text" placeholder="Maximum">
+                <span asp-validation-for="MaxSalary" style="color:red" class="text-danger"></span>
+            </div>
+
+            <label>Requred skills</label>
+            <input asp-for=Skills type="text" placeholder="e.g. Java, python, SQL">
+            <span asp-validation-for="Skills" style="color:red" class="text-danger"></span>
+
+           
+
+            <label>Company name</label>
+            <input type="text" asp-for=CompanyName placeholder="company name">
+            <span asp-validation-for="CompanyName" style="color:red" class="text-danger"></span>
+
+            <div class="form-group">
+                <label asp-for="CompanyStutus">Company Stutus</label>
+                <select asp-for="CompanyStutus" asp-items="Html.GetEnumSelectList<Job.CompanyStutusEnum>()" class="form-control">
+                    <option value="">Select</option>
+                </select>
+                <span asp-validation-for="JobType" style="color:red" class="text-danger"></span>
+            </div>
+
+            <label>Website (optional)</label>
+            <input asp-for=Website type="url" placeholder="company website">
+            <span asp-validation-for="Website" style="color:red" class="text-danger"></span>
+
+            <label>Contact email</label>
+            <input asp-for=Email type="email" placeholder="company email">
+            <span asp-validation-for="Email" style="color:red" class="text-danger"></span>
+
+            <div class="form-group">
+                <label asp-for="JobImage">Upload Company Logo (optional)</label>
+                <input asp-for="JobImage" type="file" class="form-control" />
+                <span asp-validation-for="JobImage" style="color:red" class="text-danger"></span>
+            </div>
+
+            <button class="submit-btn">Update job</button>
+
+        </div>
+
+
+    </form>
+
+
+    @* <script src="~/Layout/assets/script.js"></script>
+    <script src="~/Layout/assets/footer.js"></script> *@
+</body>
+</html>
